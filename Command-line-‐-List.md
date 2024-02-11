@@ -3,7 +3,7 @@
 - Command: `list`
 - Alias: `l`
 - Usage: `hpi list <PATH_TO_HPI_FILE> [options]`
-- Optional params:
+- Options:
   - `--only-files` or `-of`
   - `--only-dirs` or `-od`
   - `--match <PATTERN>` or `-m <PATTERN>`
